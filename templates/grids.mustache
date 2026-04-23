@@ -20,7 +20,7 @@
     The template HTML for the grids view.
 }}
 <div class="d-flex justify-content-around">
-    <button class="btn btn-primary" data-toggle="collapse" data-target="#collapseGrid" role="button" aria-expanded="true" aria-controls="collapseGrid">{{#str}} gridcreateitem, otopo {{/str}}</button>
+    <button class="btn btn-primary" data-bs-toggle="collapse" data-bs-target="#collapseGrid" role="button" aria-expanded="true" aria-controls="collapseGrid">{{#str}} gridcreateitem, otopo {{/str}}</button>
     <a class="btn btn-primary {{#hasotopo}}disabled{{/hasotopo}}" {{#hasotopo}}href="#"{{/hasotopo}}{{^hasotopo}}href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=import&object=templates&sesskey={{sesskey}}"{{/hasotopo}}>{{#str}} gridcreatefromtemplate, otopo {{/str}}</a>
     <a class="btn btn-primary {{#hasotopo}}disabled{{/hasotopo}}" {{#hasotopo}}href="#"{{/hasotopo}}{{^hasotopo}}href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=import&object=grids&sesskey={{sesskey}}"{{/hasotopo}}>{{#str}} gridimportcsv, otopo {{/str}}</a>
 </div>
@@ -30,9 +30,9 @@
         <div id="otopo-grid">
         </div>
         <div class="d-flex flex-row justify-content-end">
-            <a class="btn btn-primary ml-1 mr-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=preview&object=grids">{{#str}} saveitems, otopo {{/str}}</a>
-            {{#canmanagetemplates}}<a class="btn btn-primary ml-1 mr-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=edit&object=templates&sesskey={{sesskey}}">{{#str}} saveastemplate, otopo {{/str}}</a>{{/canmanagetemplates}}
-            {{#canexportresults}}<a class="btn btn-primary ml-1 mr-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=export&object=grids&sesskey={{sesskey}}">{{#str}} exportascsv, otopo {{/str}}</a>{{/canexportresults}}
+            <a class="btn btn-primary ms-1 me-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=preview&object=grids">{{#str}} saveitems, otopo {{/str}}</a>
+            {{#canmanagetemplates}}<a class="btn btn-primary ms-1 me-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=edit&object=templates&sesskey={{sesskey}}">{{#str}} saveastemplate, otopo {{/str}}</a>{{/canmanagetemplates}}
+            {{#canexportresults}}<a class="btn btn-primary ms-1 me-1" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=export&object=grids&sesskey={{sesskey}}">{{#str}} exportascsv, otopo {{/str}}</a>{{/canexportresults}}
         </div>
     </div>
 </div>

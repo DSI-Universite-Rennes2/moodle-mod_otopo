@@ -21,7 +21,7 @@
 }}
 <div class="alignment">
     <span data-region="input-field">
-        <select data-action="change-session" class="custom-select">
+        <select data-action="change-session" class="form-select">
             {{#sessions}}
                 <option value="{{id}}" {{#selected}}selected{{/selected}}>{{#str}} session, otopo{{/str}} {{key}} {{^validated}}({{#str}} notvalidated, otopo{{/str}}){{/validated}}</option>
             {{/sessions}}

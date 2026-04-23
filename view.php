@@ -844,10 +844,10 @@ if ($canadmin || $cangrade || $canexportresults) {
             if ($object == 'individual') {
                 $content .= '<div class="d-flex justify-content-end mt-3">';
                 if (has_capability('mod/otopo:exportresults', $modulecontext)) {
-                    $content .= '<a class="btn-otopo ml-5 mr-2 no-print" href="#" onclick="window.print()">'.get_string('print', 'otopo').'</a>';
-                    $content .= '<a id="export-csv" class="btn-otopo ml-2 mr-5 no-print" href="#">'.get_string('exportascsv', 'otopo').'</a>';
+                    $content .= '<a class="btn-otopo ms-5 me-2 no-print" href="#" onclick="window.print()">'.get_string('print', 'otopo').'</a>';
+                    $content .= '<a id="export-csv" class="btn-otopo ms-2 me-5 no-print" href="#">'.get_string('exportascsv', 'otopo').'</a>';
                 } else {
-                    $content .= '<a class="btn-otopo ml-5 mr-5 no-print" href="#" onclick="window.print()">'.get_string('print', 'otopo').'</a>';
+                    $content .= '<a class="btn-otopo ms-5 me-5 no-print" href="#" onclick="window.print()">'.get_string('print', 'otopo').'</a>';
                 }
 
                 $content .= '</div>';

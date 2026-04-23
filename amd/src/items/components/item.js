@@ -229,6 +229,7 @@ define([
                         @dragstart="startDrag($event, index)"
                         @dragend="endDrag"
                     >
+                    <nav class='navbar navbar-nav nav-item'>
                         <a class="dropdown-toggle nav-link drag-title" href="#" v-on:click="collapse">
                             <i class="icon fa fa-arrows"></i>
                             <label
@@ -238,6 +239,7 @@ define([
                                 {{strings.item}} {{index+1}}
                             </label>
                         </a>
+                    </nav>
                     </div>
                     <div class="col-md-5" v-if="!collapsed">
                         <form ref="formItem" v-bind:class="{ 'was-validated': validated }">

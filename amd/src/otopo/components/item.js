@@ -156,7 +156,7 @@ define([
                     />
                 </div>
                 <div :class="$root.$data.showComments ? 'col-md-4' : 'col-md-8'">
-                    <div class="comment border rounded pt-1 pl-3 pr-3 mb-2 shadow-sm no-print">
+                    <div class="comment border rounded pt-1 ps-3 pe-3 mb-2 shadow-sm no-print">
                         <div class="input-group mb-3">
                             <textarea
                                 v-model="justification"
@@ -169,14 +169,14 @@ define([
                         </div>
                         <small class="text-muted">Veuillez modifier le texte ci-dessus si nécessaire.</small>
                     </div>
-                    <div class="comment border rounded pt-1 pl-3 pr-3 mb-2 shadow-sm only-print">
+                    <div class="comment border rounded pt-1 ps-3 pe-3 mb-2 shadow-sm only-print">
                         <div class="input-group mb-3">
                             <p v-html="justificationHtml"></p>
                         </div>
                     </div>
                     <div class="d-flex justify-content-end">
                         <button id="show-help-modal"
-                                class="bg-light rounded pl-2 pr-3 pt-1 pb-1 border shadow-sm"
+                                class="bg-light rounded ps-2 pe-3 pt-1 pb-1 border shadow-sm"
                                 @click="showModal = true"
                         >
                             <i class="icon fa fa-question" aria-hidden="true"></i>
@@ -186,7 +186,7 @@ define([
                     </div>
                 </div>
                 <div :class="$root.$data.showComments ? 'col-md-4' : 'd-none'">
-                    <div class="comment border rounded pt-1 pl-3 pr-3 mb-2 shadow-sm">
+                    <div class="comment border rounded pt-1 ps-3 pe-3 mb-2 shadow-sm">
                         <p v-html="commentHtml"></p>
                     </div>
                 </div>

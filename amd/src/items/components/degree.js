@@ -164,15 +164,17 @@ define([
                             @dragstart="startDrag($event, itemIndex, index)"
                             @dragend="endDrag"
                         >
-                            <a class="dropdown-toggle nav-link drag-title" href="#" v-on:click="collapse">
-                                <i class="icon fa fa-arrows"></i>
-                                <label
-                                    class="font-weight-bold text-dark"
-                                    :for="'item_' + itemIndex + '_degree_name_' + index"
-                                >
-                                    {{strings.degree}} {{index+1}}
-                                </label>
-                            </a>
+                            <nav class='navbar navbar-nav nav-item'>
+                                <a class="dropdown-toggle nav-link drag-title" href="#" v-on:click="collapse">
+                                    <i class="icon fa fa-arrows"></i>
+                                    <label
+                                        class="font-weight-bold text-dark"
+                                        :for="'item_' + itemIndex + '_degree_name_' + index"
+                                    >
+                                        {{strings.degree}} {{index+1}}
+                                    </label>
+                                </a>
+                            </nav>
                         </div>
                         <div class="col-md-9" v-if="!collapsed">
                             <div class="input-group mb-3">

@@ -381,11 +381,11 @@
     width: 100%;
 }
 
-.path-mod-otopo #fitem_id_visual .custom-select {
+.path-mod-otopo #fitem_id_visual .form-select {
     width: 100%;
 }
 
-.path-mod-otopo #fitem_id_item .custom-select {
+.path-mod-otopo #fitem_id_item .form-select {
     width: 100%;
 }
 
@@ -423,4 +423,66 @@
 }
 .path-mod-otopo .nav-link.drag-title {
     padding-bottom: 0;
+}
+
+/* gestion de l'habillage sur la classe form-group pour correspondre a l'ancienne classe custom-group (boutons sur la même ligne que son label) */
+.path-mod-otopo .form-group {
+    display: flex;
+
+    & select,
+    button {
+        display: inline-block;
+        margin: 0px 2px;
+    }
+
+}
+
+/* les columns doivent avoir cette propriété pour forcer la div degree-star-container à se centrer sur son conteneur flex*/
+*[class*="col-"] {
+    position: relative;
+}
+
+/* Boutons dans l'en-tête des modals décalé à droite */
+.modal-header {
+    justify-content: space-between;
+}
+
+/* habillage des entêtes de formulaires pour la gestion de la grille. */
+nav>.drag-title {
+    color: #0f6cbf;
+    display: block;
+    width: 100%;
+
+    &:hover {
+        color: #094478;
+    }
+
+}
+
+label {
+    margin-bottom: 0.5rem;
+    color: #343a40 !important;
+}
+
+/* Les balises h récupèrent la propriété font-weight:700 */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    margin-bottom: .5rem;
+    font-weight: 700 !important;
+    line-height: 1.2;
+}
+
+/* La ligne de séparation entre le titre de la textarea et le champ doit perdre de l'opacité */
+.path-mod-assign [data-region="grade-panel"] .has-popout .col-md-3 {
+    border-bottom: var(--bs-border-width) solid rgb(0 0 0 / .1) !important;
 }

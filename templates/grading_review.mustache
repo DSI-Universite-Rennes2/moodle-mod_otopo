@@ -96,7 +96,7 @@
                                 </div>
                                 <div class="d-flex align-items-center justify-content-center">
                                     <div class="degree-action degree-action-bottom">
-                                        <a onclick="event.preventDefault()" href="#" {{#otopoid}}data-toggle="modal" data-target="#modal{{otopoid}}"{{/otopoid}}{{^otopoid}}style="cursor: default;"{{/otopoid}}><img src="{{ help }}" class="img-responsive {{^otopoid}}invisible{{/otopoid}}" /></a>
+                                        <a onclick="event.preventDefault()" href="#" {{#otopoid}}data-bs-toggle="modal" data-bs-target="#modal{{otopoid}}"{{/otopoid}}{{^otopoid}}style="cursor: default;"{{/otopoid}}><img src="{{ help }}" class="img-responsive {{^otopoid}}invisible{{/otopoid}}" /></a>
                                     </div>
                                 </div>
                             </div>
@@ -107,7 +107,7 @@
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="comment border rounded pt-1 pl-3 pr-3 mb-2 shadow-sm no-print">
+                        <div class="comment border rounded pt-1 ps-3 pe-3 mb-2 shadow-sm no-print">
                             <div class="input-group mb-3">
                                 <p>{{{ otopojustification }}}</p>
                             </div>
@@ -116,7 +116,7 @@
 
                     <div class="col-md-4">
                         {{#otopoteachercomment}}
-                        <div class="comment border rounded pt-1 pl-3 pr-3 mb-2 shadow-sm">
+                        <div class="comment border rounded pt-1 ps-3 pe-3 mb-2 shadow-sm">
                             <div class="input-group mb-3">
                                 <p>{{{ otopoteachercomment }}}</p>
                             </div>
@@ -133,7 +133,7 @@
                 <div class="modal-content rounded">
                     <div class="modal-header rounded-top">
                         <h5 class="modal-title font-weight-bold">{{ sessionchart.label  }}</h5>
-                        <button type="button" class="close close-modal" data-dismiss="modal" aria-label="Close">
+                        <button type="button" class="close close-modal" data-bs-dismiss="modal" aria-label="Close">
                             <i class="icon fa fa-times-circle" aria-hidden="true"></i>
                         </button>
                     </div>

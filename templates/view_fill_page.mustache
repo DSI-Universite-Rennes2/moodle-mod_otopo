@@ -25,7 +25,7 @@
         <div class="d-flex align-items-center">
             <img class="img-responsive" src="{{ imagemrotopo }}" alt="Mr otopo" />
             <h2 class="bar-title otopo">OTOPO</h2>
-            <h1 class="otopo ml-auto">
+            <h1 class="otopo ms-auto">
                 {{#progress}}{{#str}} fillmyprogression, otopo {{/str}}{{/progress}}
                 {{#evolution}}{{#str}} fillmyevolution, otopo {{/str}}{{/evolution}}
                 {{#evaluate}}{{displayname}}{{/evaluate}}
@@ -61,7 +61,7 @@
                         </a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" data-toggle="modal" data-target="#gridModal">
+                        <a href="#" data-bs-toggle="modal" data-bs-target="#gridModal">
                             <div class="d-flex flex-column align-items-center">
                                 <div class="bar-icon">
                                     <i class="fa fa-sticky-note fa-fw " title="home" aria-label="home"></i>
@@ -191,7 +191,7 @@
                                     </div>
                                     <div class="d-flex align-items-center justify-content-center">
                                         <div class="degree-action degree-action-bottom">
-                                            <a onclick="event.preventDefault()" href="#" {{#degree}}data-toggle="modal" data-target="#modal{{id}}"{{/degree}}{{^degree}}style="cursor: default;"{{/degree}}><img src="{{ help }}" class="img-responsive {{^degree}}invisible{{/degree}}" /></a>
+                                            <a onclick="event.preventDefault()" href="#" {{#degree}}data-bs-toggle="modal" data-bs-target="#modal{{id}}"{{/degree}}{{^degree}}style="cursor: default;"{{/degree}}><img src="{{ help }}" class="img-responsive {{^degree}}invisible{{/degree}}" /></a>
                                         </div>
                                     </div>
                                 </div>
@@ -202,7 +202,7 @@
                                         <div class="modal-content rounded">
                                             <div class="modal-header rounded-top">
                                                 <h5 class="modal-title font-weight-bold">{{displayname}}</h5>
-                                                <button type="button" class="close close-modal" data-dismiss="modal" aria-label="Close">
+                                                <button type="button" class="close close-modal" data-bs-dismiss="modal" aria-label="Close">
                                                     <i class="icon fa fa-times-circle" aria-hidden="true"></i>
                                                 </button>
                                             </div>
@@ -228,8 +228,8 @@
             <div class="no-print mb-3">
                 <div class="row">
                     <div class="col-sm-6 d-flex justify-content-center align-items-center">
-                        <label class="m-0 mr-2" for="id_visual">{{#str}}evolutionchoosevisual, otopo{{/str}}</label>
-                        <select class="custom-select" name="visual" id="id_visual">
+                        <label class="m-0 me-2 form-label" for="id_visual">{{#str}}evolutionchoosevisual, otopo{{/str}}</label>
+                        <select class="form-select" name="visual" id="id_visual">
                             <option value="radar" {{#visualradar}}selected=""{{/visualradar}}>
                                 {{#str}}radar, otopo{{/str}}
                             </option>
@@ -239,8 +239,8 @@
                         </select>
                     </div>
                     <div class="col-sm-6 d-flex justify-content-center align-items-center">
-                        <label class="m-0 mr-2" for="id_item">{{#str}}evolutionperitem, otopo{{/str}}</label>
-                        <select class="custom-select" name="item" id="id_item">
+                        <label class="m-0 me-2 form-label" for="id_item">{{#str}}evolutionperitem, otopo{{/str}}</label>
+                        <select class="form-select" name="item" id="id_item">
                             <option value="">{{#str}}chooseall, otopo{{/str}}</option>
                             {{#items}}
                                 <option value="{{id}}">{{#shortentext}} 36, {{name}}{{/shortentext}}</option>
@@ -273,9 +273,9 @@
             </div>
             <div id="evaluate"></div>
             <div class="d-flex justify-content-end">
-                <a class="btn-otopo ml-5 mr-2 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
-                <a class="btn-otopo ml-2 mr-2 no-print" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=progress">{{#str}} save {{/str}}</a>
-                <a class="btn-otopo ml-2 mr-5 no-print" href="#" data-toggle="modal" data-target="#validateModal">{{#str}} validate, otopo {{/str}}</a>
+                <a class="btn-otopo ms-5 me-2 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
+                <a class="btn-otopo ms-2 me-2 no-print" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=progress">{{#str}} save {{/str}}</a>
+                <a class="btn-otopo ms-2 me-5 no-print" href="#" data-bs-toggle="modal" data-bs-target="#validateModal">{{#str}} validate, otopo {{/str}}</a>
             </div>
 
             <div class="modal fade" id="validateModal" tabindex="-1" role="dialog" aria-labelledby="validateModalLabel" aria-hidden="true">
@@ -283,7 +283,7 @@
                     <div class="modal-content">
                         <div class="modal-header">
                             <h5 class="modal-title">{{#str}} validate, otopo {{/str}}</h5>
-                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                            <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
                                 <span aria-hidden="true">&times;</span>
                             </button>
                         </div>
@@ -291,7 +291,7 @@
                             {{#str}}validate_help, otopo{{/str}}
                         </div>
                         <div class="modal-footer">
-                            <button type="button" class="btn btn-secondary" data-dismiss="modal">{{#str}}cancel{{/str}}</button>
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{#str}}cancel{{/str}}</button>
                             <a class="btn btn-primary" href="{{config.wwwroot}}/mod/otopo/view.php?id={{cm.id}}&action=validate&session={{sessionid}}&sesskey={{sesskey}}">{{#str}} validate, otopo {{/str}}</a>
                         </div>
                     </div>
@@ -308,7 +308,7 @@
         <div class="modal-content">
             <div class="modal-header">
                 <h5 class="modal-title">{{#str}} fillmygrid, otopo {{/str}}</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
                     <span aria-hidden="true">&times;</span>
                 </button>
             </div>

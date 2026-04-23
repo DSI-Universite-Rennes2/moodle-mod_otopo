@@ -48,11 +48,11 @@
 </div>
 <div class="d-flex justify-content-end mt-3">
     {{#canexportresults}}
-        <a class="btn-otopo ml-5 mr-2 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
-        <a id="export-csv" class="btn-otopo ml-2 mr-5 no-print" data-cmid="{{cmid}}" href="#">{{#str}} exportascsv, otopo {{/str}}</a>
+        <a class="btn-otopo ms-5 me-2 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
+        <a id="export-csv" class="btn-otopo ms-2 me-5 no-print" data-cmid="{{cmid}}" href="#">{{#str}} exportascsv, otopo {{/str}}</a>
     {{/canexportresults}}
     {{^canexportresults}}
-        <a class="btn-otopo ml-5 mr-5 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
+        <a class="btn-otopo ms-5 me-5 no-print" href="#" onclick="window.print()">{{#str}} print, otopo {{/str}}</a>
     {{/canexportresults}}
 </div>
 {{/hasdistribution}}
