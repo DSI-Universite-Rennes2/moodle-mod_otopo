@@ -486,3 +486,12 @@ h6,
 .path-mod-assign [data-region="grade-panel"] .has-popout .col-md-3 {
     border-bottom: var(--bs-border-width) solid rgb(0 0 0 / .1) !important;
 }
+
+.otopo-sessions-list .otopo-sessions-label {
+   scrollbar-width: none;
+   padding-bottom: .4rem;
+}
+
+.otopo-sessions-list .otopo-sessions-lock {
+   padding-bottom: .8rem;
+}
